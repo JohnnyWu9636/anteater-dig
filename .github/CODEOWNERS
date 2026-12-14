@@ -1,0 +1,9 @@
+# Each part's owner is asked to review changes to their folder.
+# Replace the placeholders with your friends' GitHub usernames once they join.
+/src/engine/        @JohnnyWu9636
+/tests/engine/      @JohnnyWu9636
+/docs/CONTRACTS.md  @JohnnyWu9636
+# /src/content/     @PART2_USERNAME
+# /tests/content/   @PART2_USERNAME
+# /src/ui/          @PART3_USERNAME
+# /tests/ui/        @PART3_USERNAME

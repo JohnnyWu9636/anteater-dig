@@ -1,0 +1,53 @@
+/* Part 3 · Interface — placeholder styles. Replace freely. */
+:root {
+  --uci-blue: #0064a4;
+  --uci-gold: #ffd200;
+  --soil: #3b2a1a;
+  font-family: system-ui, sans-serif;
+  color: #f6f1e7;
+  background: var(--soil);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: start center;
+}
+
+main {
+  width: min(36rem, 100% - 2rem);
+  padding: 2rem 0;
+}
+
+h1 {
+  color: var(--uci-gold);
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--uci-gold);
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+input {
+  font: inherit;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 2px solid var(--uci-blue);
+  width: min(20rem, 100%);
+}
+
+.meta,
+.clock {
+  opacity: 0.8;
+}
+
+pre {
+  font-size: 1.25rem;
+}
